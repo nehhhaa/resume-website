@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#070914">
+  <meta name="description" content="Neha V Jadhav — software developer and CSE student.">
+  <title>Neha V Jadhav — Digital Playground</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/3d.css">
+  <script type="importmap">
+    { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js" } }
+  </script>
+  <script type="module" src="js/3d.js"></script>
+</head>
+<body>
+  <canvas id="universe" aria-label="Interactive 3D animated scene"></canvas>
+  <div class="grain"></div>
+  <nav class="topbar">
+    <a class="brand" href="3d.html">NEHA<span>✳</span></a>
+    <div class="navlinks"><a href="#about">ABOUT</a><a href="#work">WORK</a><a href="#stack">STACK</a></div>
+    <a class="nav-cta" href="mailto:neha031105@gmail.com">LET'S TALK ↗</a>
+  </nav>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow"><i></i> CSE STUDENT · DEVELOPER · BUILDER</div>
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="overline">HELLO, WORLD. I'M</p>
+          <h1>Neha<br><span>V Jadhav</span><b>.</b></h1>
+          <p class="hero-text">I turn curious ideas into useful software.<br>Exploring the space between code, AI and creativity.</p>
+          <div class="actions">
+            <a class="button primary" href="#work">EXPLORE MY WORK <span>↗</span></a>
+            <a class="button secondary" href="https://github.com/nehhhaa" target="_blank" rel="noreferrer">GITHUB ↗</a>
+          </div>
+          <div class="micro"><span>SCROLL TO EXPLORE</span><span class="scroll-line"></span><span>01 / 03</span></div>
+        </div>
+        <div class="scene-hint"><span class="crosshair">+</span><span>INTERACTIVE 3D OBJECT</span><small>MOVE YOUR CURSOR</small></div>
+      </div>
+      <div class="side-note">DESIGNING · BUILDING · LEARNING</div>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="section-label">01 / THE HUMAN BEHIND THE CODE</div>
+      <div class="about-grid">
+        <h2>Curiosity is<br>my <em>runtime.</em></h2>
+        <div><p>I'm a Computer Science Engineering student at PES Institute of Technology and Management, Shivamogga. I enjoy solving problems, learning how systems work and building projects that turn concepts into something people can use.</p><p class="muted">Currently exploring software development, machine learning and stronger computer science fundamentals.</p></div>
+      </div>
+    </section>
+
+    <section class="work section" id="work">
+      <div class="section-label">02 / SELECTED BUILDS</div>
+      <div class="section-heading"><h2>Things I've <em>made.</em></h2><span>SMALL BUILDS. REAL LEARNING.</span></div>
+      <div class="project-grid">
+        <a class="project p1" href="https://github.com/nehhhaa/Stock-Price-Prediction" target="_blank" rel="noreferrer"><div class="project-top"><span>01 — MACHINE LEARNING</span><span>↗</span></div><div class="project-art chart-art"><div class="chart-label">TCS / PRICE MODEL</div><svg viewBox="0 0 420 130" preserveAspectRatio="none"><path d="M0 105 C35 100 40 62 80 75 S125 115 160 70 S210 65 245 48 S290 78 330 35 S385 40 420 8" fill="none" stroke="#b8a0ff" stroke-width="3"/><path d="M0 105 C35 100 40 62 80 75 S125 115 160 70 S210 65 245 48 S290 78 330 35 S385 40 420 8 L420 130 L0 130Z" fill="url(#fade)"/><defs><linearGradient id="fade" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#9b7cff" stop-opacity=".3"/><stop offset="1" stop-color="#9b7cff" stop-opacity="0"/></linearGradient></defs></svg></div><h3>Stock Price Prediction</h3><p>Regression model with moving-average features and a Streamlit interface.</p><div class="tags"><span>PYTHON</span><span>SCIKIT-LEARN</span><span>STREAMLIT</span></div></a>
+        <a class="project p2" href="https://github.com/nehhhaa/multi-agent-dev-system" target="_blank" rel="noreferrer"><div class="project-top"><span>02 — AI SYSTEMS</span><span>↗</span></div><div class="project-art nodes-art"><div class="node center">AI</div><div class="node n-a">PLAN</div><div class="node n-b">BUILD</div><div class="node n-c">TEST</div><div class="node n-d">REVIEW</div><div class="orbit"></div></div><h3>Multi-Agent Dev System</h3><p>A multi-agent workflow concept for planning, generating and reviewing software.</p><div class="tags"><span>PYTHON</span><span>LANGGRAPH</span><span>STREAMLIT</span></div></a>
+        <a class="project p3" href="https://github.com/nehhhaa/online-student-registration" target="_blank" rel="noreferrer"><div class="project-top"><span>03 — WEB DEVELOPMENT</span><span>↗</span></div><div class="project-art form-art"><div class="fake-window"><div class="window-dots">● ● ●</div><div class="fake-title">STUDENT PORTAL</div><div class="fake-line"></div><div class="fake-line short"></div><div class="fake-submit">SUBMIT ↗</div></div></div><h3>Online Registration</h3><p>A responsive student registration interface with a deployed demo.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JAVASCRIPT</span></div></a>
+      </div>
+    </section>
+
+    <section class="stack section" id="stack">
+      <div class="section-label">03 / TOOLS IN MY WORKSPACE</div>
+      <div class="section-heading"><h2>My current <em>toolkit.</em></h2><span>ALWAYS EXPANDING</span></div>
+      <div class="stack-list"><div><small>LANGUAGES</small><p>Python <b>·</b> Java <b>·</b> C <b>·</b> JavaScript</p></div><div><small>WEB & DATA</small><p>HTML <b>·</b> CSS <b>·</b> MySQL <b>·</b> Streamlit</p></div><div><small>TOOLS</small><p>Git <b>·</b> GitHub <b>·</b> VS Code <b>·</b> IntelliJ IDEA</p></div><div><small>EXPLORING</small><p>DSA <b>·</b> Machine Learning <b>·</b> Computer Networks</p></div></div>
+    </section>
+  </main>
+  <footer><span>NEHA V JADHAV © 2026</span><span>BUILT WITH CURIOSITY + THREE.JS</span><a href="mailto:neha031105@gmail.com">SAY HELLO ↗</a></footer>
+</body>
+</html>
